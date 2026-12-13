@@ -2600,10 +2600,10 @@ react-router@7.18.7:
     cookie "^1.0.1"
     set-cookie-parser "^2.6.0"
 
-react-scrollspy-navigation@^2.1.1:
-  version "2.1.1"
-  resolved "https://registry.npmjs.org/react-scrollspy-navigation/-/react-scrollspy-navigation-2.1.1.tgz"
-  integrity sha512-f/WQMkjda8BAFk96pt4phTVzd8+Ms65wLAPHn/3NSbAzWXb0zdsqtQ81vxhuZ3pZlS/GJCxNcujzzD4/nOukKQ==
+react-scrollspy-navigation@^2.1.2:
+  version "2.1.2"
+  resolved "https://registry.yarnpkg.com/react-scrollspy-navigation/-/react-scrollspy-navigation-2.1.2.tgz#b68f40fb12bb540cf4d0e1118057b6953e653728"
+  integrity sha512-fxH2XHTD9m7Gte32SCJPiTGlIpUL1h0CJDEFD+rI4cy8EmKACOVEX2SRvZS17+Y1YNiKHWob/vUSfQ9NZ9hUCA==
 
 react-stately@3.49.0:
   version "3.49.0"
